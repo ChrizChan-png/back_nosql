@@ -1,0 +1,12 @@
+create database student;
+
+CREATE TABLE users (
+    ->     id INT AUTO_INCREMENT PRIMARY KEY,
+    ->     name VARCHAR(100),
+    ->     gender VARCHAR(10)
+    -> );
+
+INSERT INTO users (name, gender)
+    -> VALUES
+    -> ('Christian Pedregosa', 'Male'),
+    -> ('Christene Elpides', 'Female');
